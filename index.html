@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>ПромСтройСнаб</title>
+</head>
+
+<body>
+
+    <header>
+        <div class="container header__top">
+
+            <div class="header__item">
+                <i data-lucide="warehouse" class="warehouse"></i>
+                <div class="header__item__break">
+                    <p class="text-14">работа склада с 8:00 до 20:00</p>
+                    <p class="text-14">доставка 24/7</p>
+                </div>
+            </div>
+
+            <div class="header__item">
+                <i data-lucide="map-pin" class="map-pin"></i>
+                <p class="text-14">101000, г. Москва, ул. Мясницкая 24/7, стр. 3, этаж 3, оф. 322</p>
+            </div>
+
+            <div class="header__actions">
+
+                <a href="tel:+79882892387" class="text-14 header__item">
+                    <i data-lucide="phone" class="phone"></i>
+                    <p class="text-14">+7 988 289 2387</p>
+                </a>
+
+                <span class="header__separator"></span>
+
+                <a class="text-14 header__item" href="/login" class="header__item">
+                    <i data-lucide="user" class="user"></i>
+                    <p>Войти</p>
+                </a>
+
+            </div>
+
+        </div>
+
+        <nav>
+            <div class="container header__bottom">
+
+                <!-- Logo -->
+                <div class="burger__menu">
+                    <button class="burgerBtn">
+                        <img src="assets/бургер.svg" alt="Бургер">
+                    </button>
+                    <h1 class="logo text-big">ПромТрансСнаб</h1>
+                </div>
+
+                <div class="nav__mobile">
+                    <a href="#" class="nav__mobile-link">Главная</a>
+                    <a href="#catalog" class="nav__mobile-link">Продукты</a>
+                    <a href="#about" class="nav__mobile-link">О компании</a>
+                    <a href="#contacts" class="nav__mobile-link">Контакты</a>
+                </div>
+
+
+                <!-- Links -->
+                <div class="nav__links">
+
+                    <a href="#" class="nav__link">Главная</a>
+
+                    <a href="#catalog" class="nav__link">
+                        Продукты
+                    </a>
+
+                    <a href="#about" class="nav__link">О компании</a>
+                    <a href="#contacts" class="nav__link">Контакты</a>
+
+                </div>
+
+                <!-- Cart -->
+                <div class="nav__cart">
+
+                    <div class="nav__cart-items">
+                        <i data-lucide="shopping-cart" class="shopping-cart"></i>
+                        <span class="cart__count">2</span>
+                    </div>
+
+
+                    <div class="nav__cart-info">
+                        <span class="text-12-400">товары:</span>
+                        <span class="text-16-700">250 000 ₽</span>
+                    </div>
+
+                </div>
+
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="container hero__content">
+            <h1 class="hero__title">
+                Пиломатериалы, уголь,<br>
+                щебень, цемент, песок
+            </h1>
+
+            <h2>в Ленинске-Кузнецком с доставкой</h2>
+
+            <div class="hero__actions">
+                <a href="#catalog" class="hero__btn hero__btn-catalog">
+                    в каталог
+                    <i data-lucide="chevron-right"></i>
+                </a>
+
+                <a href="#contacts" class="hero__btn hero__btn-phone">
+                    заказать звонок
+                </a>
+            </div>
+
+            <p class="hero__socials-text">
+                или связаться с нами через соцсети
+            </p>
+
+            <div class="hero__socials">
+                <a href="#">
+                    <img src="assets/vk.svg" alt="ВКонтакте">
+                </a>
+
+                <a href="#">
+                    <img src="assets/ok.svg" alt="Одноклассники">
+                </a>
+
+                <a href="#">
+                    <img src="assets/tg.svg" alt="Telegram">
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <span class="separator"></span>
+
+    <section id="catalog" class="tile container">
+        <div class="tile__item tile__item--big">
+            <h2>Пиломатериалы</h2>
+            <img class="wood" src="assets/image 25.png" alt="Фото материала">
+        </div>
+
+        <div class="tile__item">
+            <h2>Уголь</h2>
+            <img class="coal" src="assets/1644960360_29-fikiwiki-com-p-kartinki-uglya-32 1.png" alt="Фото материала">
+        </div>
+
+        <div class="tile__item tile__item--sheben">
+            <h2>Щебень</h2>
+            <img class="sheben" src="assets/image 30.png" alt="Фото материала">
+        </div>
+
+        <div class="tile__item">
+            <h2>Песок <span class="tile__subtitle">(карьерный, речной)</span></h2>
+            <img class="sand" src="assets/sand.png" alt="Фото материала">
+        </div>
+
+        <div class="tile__item tile__item--cement">
+            <h2>Цемент</h2>
+            <img class="cement" src="assets/image 66.png" alt="Фото материала">
+        </div>
+    </section>
+
+    <section class="advantages container">
+        <h1 class="text-title">НАШИ ПРЕИМУЩЕСТВА</h1>
+
+        <div class="advantages__list">
+            <div class="advantages__item">
+                <img src="assets/advantages/Vector-2.svg" alt="Преимущество">
+                <p>Любая форма оплаты</p>
+            </div>
+
+            <div class="advantages__item">
+                <img src="assets/advantages/Vector-3.svg" alt="Преимущество">
+                <p>Поставки по Кемеровской области и России</p>
+            </div>
+
+            <div class="advantages__item">
+                <img src="assets/advantages/Vector-4.svg" alt="Преимущество">
+                <p>Собственное производство</p>
+            </div>
+
+            <div class="advantages__item">
+                <img src="assets/advantages/Vector.svg" alt="Преимущество">
+                <p>Качественная продукция</p>
+            </div>
+
+            <div class="advantages__item">
+                <img src="assets/advantages/Vector-1.svg" alt="Преимущество">
+                <p>Цены первого поставщика</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="discount container">
+        <h1>АКЦИИ</h1>
+
+        <div class="discount__content">
+
+
+            <div class="discount__slide">
+                <div class="discount__item">
+                    <h1>Песок карьерный</h1>
+
+                    <div class="discount__size">
+                        <p>Скидка <span>20%</span></p>
+                    </div>
+
+                    <div class="discount__pricecompare">
+                        <h3>550 руб/м3 <span>750руб/м3</span></h3>
+                    </div>
+
+                    <button>
+                        купить сейчас
+                    </button>
+
+                    <img src="/assets/discount/песок скидки.png" alt="Скидка на материал">
+                </div>
+
+                <div class="discount__item">
+                    <h1>Песок карьерный</h1>
+
+                    <div class="discount__pricecompare">
+                        <h3>550 руб/м3 <span>750руб/м3</span></h3>
+                    </div>
+
+                    <button>
+                        купить сейчас
+                    </button>
+
+                    <img src="/assets/discount/щебень скидки.png" alt="Скидка на материал">
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <div class="delievery container">
+        <h1 class="text-title">Доставка</h1>
+
+        <p>Доставка стройматериалов в срок и в полном объеме "золотое правило" нашей компании. Для обеспечения
+            своевременной и систематичной поставки на объекты наших клиентов, мы используем более 20 единиц грузовой
+            техники, поэтому доставка стройматериалов осуществляется на следующий день после: <br>
+            Оформления заказа (для физических лиц);<br>
+            После поступления денежных средств на расчетный счет (для юридических лиц).
+        </p>
+
+        <div class="delievery__grid">
+            <div class="delievery__item">
+                <h1 class="align-right">Доставка в розницу осуществляется <br> собственным транспортом.</h1>
+
+                <img src="assets/delievery/вагон.png" alt="Вагон">
+            </div>
+
+            <div class="delievery__item">
+                <h1 class="align-left">Оптовые поставки осуществляются <br> автотранспортом и по Ж/д.</h1>
+
+                <img src="assets/delievery/вагон.png" alt="Вагон">
+            </div>
+        </div>
+    </div>
+
+    <section class="container cooperation">
+        <h1 class="text-title">оптовикам</h1>
+
+        <div class="cooperation__info">
+            <ol>
+                <li>Работаем по предварительно заключенному договору.</li>
+                <li>Гарантированно выполняем свои обязательства перед клиентами.</li>
+                <li>Можем организовать отлаженные поставки Пиломатериала, угля и нерудных материалов на объекты с целью
+                    обеспечения бесперебойной работы.</li>
+            </ol>
+        </div>
+
+        <div class="cooperation-advantages">
+            <h2 class="text-subtitle">Другие преимущества ООО «ПромСтройСнаб»:</h2>
+
+            <div class="cooperation-advantages__grid">
+                <div class="cooperation-advantages__item">
+                    <img src="/assets/cooperation advantages/Vector.svg" alt="Наличие больших складских площадей">
+                    <p>Наличие больших складских площадей;</p>
+                </div>
+
+                <div class="cooperation-advantages__item">
+                    <img src="/assets/cooperation advantages/Vector-1.svg" alt="Любая форма оплаты">
+                    <p>Любая форма оплаты</p>
+                </div>
+
+                <div class="cooperation-advantages__item">
+                    <img src="/assets/cooperation advantages/Vector-2.svg" alt="Грамотная система логистики">
+                    <p>Грамотная система логистики;</p>
+                </div>
+
+                <div class="cooperation-advantages__item">
+                    <img src="/assets/cooperation advantages/Vector-3.svg" alt="Четкое соблюдение сроков отгрузки">
+                    <p>Четкое соблюдение сроков отгрузки;</p>
+                </div>
+
+                <div class="cooperation-advantages__item">
+                    <img src="/assets/cooperation advantages/Vector-4.svg" alt="Обширная география развозки">
+                    <p>Обширная география развозки;</p>
+                </div>
+
+                <div class="cooperation-advantages__item">
+                    <img src="/assets/cooperation advantages/Vector-5.svg"
+                        alt="Собственные карьерные запасы материалов">
+                    <p>Собственные карьерные запасы материалов.</p>
+                </div>
+            </div>
+
+            <button>Для заключения договора на поставку
+                <br>свяжитесь с нами</button>
+        </div>
+    </section>
+
+    <section id="about" class="about container">
+        <h1 class="text-title">О НАС</h1>
+
+        <div class="about__content">
+            <div class="about__info">
+                <p>Мы рады вас видеть на нашем официальном сайте ООО «ПромСтройСнаб». Наша компания занимается продажей
+                    Пиломатериала, Угля, Щебня, Цемента, Песка высокого качества по Кемеровской области. <br> <br>
+                    В частности, осуществляем оптовые поставки щебня, песка, отсева, и прочего сырья на объекты в
+                    Ленинске-Кузнецком и Кемеровской области. <br> <br>
+                    Ведем активное сотрудничество с производственными, строительными и дорожными фирмами, а также, с
+                    бетонными заводами и другими организациями.</p>
+            </div>
+
+            <img src="/assets/about/Frame 28.png" alt="Фото о нас">
+        </div>
+    </section>
+
+    <section class="gallery container">
+        <h1 class="text-title">Наши фотографии</h1>
+
+        <img src="assets/arrow-left.svg" class="slide-left" alt="Стрелка" />
+        <img src="assets/arrow-right.svg" class="slide-right" alt="Стрелка" />
+
+        <div class="gallery__content">
+            <div class="gallery__grid">
+                <img src="/assets/about/image 40.png" alt="Фото с галереи">
+                <img src="/assets/about/image 41.png" alt="Фото с галереи">
+                <img src="/assets/about/image 42.png" alt="Фото с галереи">
+            </div>
+
+        </div>
+    </section>
+
+    <section class="review container">
+        <h1 class="text-title">ОТЗЫВЫ</h1>
+
+        <img src="assets/arrow-left.svg" class="slide-left" alt="Стрелка" />
+        <img src="assets/arrow-right.svg" class="slide-right" alt="Стрелка" />
+
+        <div class="review__content">
+            <div class="review__grid">
+                <div class="review__item">
+                    <img src="/assets/reviews/1.png" alt="Пользователь">
+                    <p>Компания ООО “СамСофтЛайн” выражает благодарность за качественную и своевременную поставку
+                        материала, за внимательный подход к поставленной задаче.</p>
+
+                    <div class="review__info">
+                        <span>5 марта 2022</span>
+                        <img src="/assets/reviews/stars.png" alt="Оценка">
+                    </div>
+                </div>
+
+                <div class="review__item review__item-center">
+                    <img src="/assets/reviews/2.png" alt="Пользователь">
+                    <p>Настоящим письмом выражаем искренюю благодарность за профессионально выполненную работу.</p>
+
+                    <div class="review__info">
+                        <span>5 марта 2022</span>
+                        <img src="/assets/reviews/stars.png" alt="Оценка">
+                    </div>
+                </div>
+
+                <div class="review__item">
+                    <img src="/assets/reviews/3.png" alt="Пользователь">
+                    <p>Компания ООО “СамСофтЛайн” выражает благодарность за качественную и своевременную поставку
+                        материала, за внимательный подход к поставленной задаче.</p>
+
+                    <div class="review__info">
+                        <span>5 марта 2022</span>
+                        <img src="/assets/reviews/stars.png" alt="Оценка">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="request container">
+        <div class="request__content">
+            <h2> Уточните любую информацию, заказав обратный звонок</h2>
+
+            <form>
+                <div class="request__inputs">
+                    <input type="text" placeholder="Ваше имя">
+                    <input type="tel" placeholder="Ваш телефон">
+                    <input type="email" placeholder="Ваша почта">
+                    <div class="request__confirm">
+                        <input type="checkbox" id="request__confirmation-checkbox">
+                        <label for="request__confirmation-checkbox">
+                            Согласен с обработкой моих персональных данных в <br> соответствии с <span
+                                class="underline">политикой
+                                конфиденциальности</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="request__sumbit">
+                    <img src="assets/request form/request img.svg" alt="">
+                    <button type="submit" class="btn-primary">отправить</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <section id="contacts" class="contacts container">
+        <h1 class="text-title">КОНТАКТЫ</h1>
+
+        <div class="contacts__info">
+            <div class="contacts__grid">
+                <div class="contacts__item">
+                    <img src="assets/contacts/Vector (3).svg" alt="Реквезиты">
+                    <p>+7 988 289 2387</p>
+                </div>
+
+                <div class="contacts__item">
+                    <img src="assets/contacts/Vector (4).svg" alt="Реквезиты">
+                    <p>доставка 24/7</p>
+                </div>
+
+                <div class="contacts__item">
+                    <img src="assets/contacts/Vector (5).svg" alt="Реквезиты">
+                    <p>работа склада с 8:00 до 20:00</p>
+                </div>
+
+                <div class="contacts__item">
+                    <img src="assets/contacts/Vector (6).svg" alt="Реквезиты">
+                    <p>101000, г. Москва, ул. Мясницкая 24/7, стр. 3, этаж 3, оф. 322</p>
+                </div>
+
+                <div class="contacts__item">
+                    <img src="assets/contacts/Vector (7).svg" alt="Реквезиты">
+                    <p>Реквезиты</p>
+                </div>
+            </div>
+
+            <div class="contacts__map">
+
+            </div>
+        </div>
+
+        <div class="contacts__details">
+            <div class="contacts__details-left">
+                <ul>
+                    <li>УНП 190832780</li>
+                    <li>ОКПО 377225215000</li>
+                    <li>р/с BY57MMBN30120218300109330000</li>
+                    <li>в ОАО «Банк Дабрабыт»</li>
+                    <li>BIC банка MMBNBY22</li>
+                </ul>
+            </div>
+
+            <div class="contacts__details-right">
+                <ul>
+                    <li>г.Минск, ул. Коммунистическая, 49</li>
+                    <li>Тел.(fax) (017) 354-75-75, 256-14-03, 377-50-64 (бухг).</li>
+                    <li>Директор – Гронтковский Владимир Юрьевич <br> действующий на основании Устава</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer__container">
+            <div class="footer__nav">
+                <a href="#">ГЛАВНАЯ</a>
+                <a href="#">КАТАЛОГ</a>
+                <a href="#">КОНТАКТЫ</a>
+                <a href="#">О НАС</a>
+                <a href="#">ОПТОВИКАМ</a>
+            </div>
+
+            <div class="footer__tiles">
+                <a href="#">Щебень</a>
+                <a href="#">Песок</a>
+                <a href="#">Цемент</a>
+                <a href="#">Уголь</a>
+                <a href="#">Древесина</a>
+                <a href="#">Пиломатериал</a>
+            </div>
+
+            <div class="footer__info">
+                <div class="footer__info-item">
+                    <p>101000, г. Москва, ул. Мясницкая 24/7, стр. 3, этаж 3, оф. 322</p>
+                    <img src="assets/contacts/Vector (6).svg">
+                </div>
+
+                <div class="footer__info-item">
+                    <p>+7 988 289 2387</p>
+                    <img src="assets/contacts/Vector (3).svg" alt="">
+                </div>
+
+                <div class="footer__info-socials">
+                    <a href="#">
+                        <img src="assets/vk.svg" alt="ВКонтакте">
+                    </a>
+
+                    <a href="#">
+                        <img src="assets/ok.svg" alt="Одноклассники">
+                    </a>
+
+                    <a href="#">
+                        <img src="assets/tg.svg" alt="Telegram">
+                    </a>
+                </div>
+
+                <button>заказать звонок</button>
+            </div>
+        </div>
+    </footer>
+    
+    <div id="warning-modal" class="warning__modal warning__modal-active">
+        <div class="warning__modal-content">
+            <h3>Важное уведомление</h3>
+            <p>Обратите внимание, что данный макет не является моей авторской разработкой. Он использован исключительно
+                в учебных целях (для демонстрации навыков верстки / портфолио).</p>
+            <button class="warning__modal-close">Понятно</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
